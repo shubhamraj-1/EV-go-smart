@@ -47,3 +47,15 @@ opencode.jsonc
 # Internship report
 EVgoSmart.pdf
 
+*.zip
+ev-go-source.txt
+part1-api.txt
+part2-logic.txt
+part3-db-ui.txt
+next-env.d - Copy.ts
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+*.tsbuildinfo
